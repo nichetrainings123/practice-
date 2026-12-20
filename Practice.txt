@@ -1,2 +1,9 @@
 git file operations
 git branch operations 
+Type of repo on git hub 
+public repo 
+private repo 
+Repo operation 
+already repo is on top of git hub
+to take on prem repo to git 
+git clone  
